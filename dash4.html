@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PRISM Dashboard</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1e1e1e;
+      color: white;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 280px;
+      background-color: #333;
+      padding: 20px;
+      height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+
+    .sidebar-header {
+      display: flex;
+      align-items: center;
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #555;
+    }
+
+    .sidebar-header img {
+      height: 50px;
+      margin-right: 15px;
+    }
+
+    .sidebar-header h1 {
+      font-size: 24px;
+      margin: 0;
+      font-weight: 600;
+    }
+
+    .main-content {
+      flex-grow: 1;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    header {
+      background-color: #444;
+      padding: 20px 40px;
+      display: flex;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    #controls label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    select {
+      padding: 8px 12px;
+      font-size: 14px;
+      border-radius: 5px;
+      width: 100%;
+      background-color: #444;
+      color: white;
+      border: 1px solid #666;
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      padding: 30px 40px;
+      max-width: 1600px;
+    }
+
+    .tile {
+      background-color: #555;
+      border-radius: 8px;
+      padding: 20px;
+      min-height: 200px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .tile.loading {
+      justify-content: center;
+      align-items: center;
+    }
+
+    .tile.weather-widgets {
+      grid-column: 1 / -1;
+      min-height: 120px;
+    }
+
+    .loader {
+      border: 5px solid #666;
+      border-top: 5px solid #3498db;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      animation: spin 1.5s linear infinite;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .tile h4 {
+      margin: 0 0 15px 0;
+      font-size: 18px;
+      font-weight: 600;
+      width: 100%;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #666;
+    }
+
+    .tile .tile-content {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .tile-content i {
+      color: #00bcd4;
+      margin-right: 6px;
+      min-width: 16px;
+    }
+
+    .weather-grid {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 5px 15px;
+      width: 100%;
+    }
+
+    .weather-grid i {
+      color: #fdd835;
+    }
+
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+    }
+
+    img.road {
+      width: 100%;
+      height: auto;
+      max-height: 400px;
+      object-fit: contain;
+      border-radius: 8px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .defect-images-container {
+      display: flex;
+      gap: 15px;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+    }
+
+    .defect-images-container img.road {
+      flex: 1;
+      min-width: 0;
+    }
+
+    #roadImageTile:hover {
+      background-color: #666;
+      transition: background-color 0.3s ease;
+    }
+
+    .widgets {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      width: 100%;
+    }
+
+    .widget {
+      text-align: center;
+      flex: 0 0 auto;
+      min-width: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .widget canvas {
+      background: transparent;
+      margin-bottom: 8px;
+    }
+
+    .widget-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #ccc;
+    }
+    /* Camera Map Container Height Fix */
+    .sidebar .camera-map-container {
+      flex-grow: 1;
+      min-height: 300px;
+      max-height: 500px;
+    }
+    .camera-map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+  </style>
+  
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-header">
+    <img src="static/PRISMlogo.png" alt="Logo">
+    <h1>PRISM</h1>
+  </div>
+  <div id="controls">
+    <label for="locationSelector">Location</label>
+    <select id="locationSelector" onchange="updateDashboard()">
+      <option value="0">Location 1 - Audley Weir (South)</option>
+      <option value="1">Location 2 - Great Western Highway (Katoomba)</option>
+      <option value="2">Location 3 - York St and Margaret St</option>
+    </select>
+  <div style="margin-top: 30px;">
+  <label style="font-weight: bold; font-size: 15px;">Camera Locations</label>
+  <div class="camera-map-container" style="height: 400px;">
+    <iframe src="static/full_camera_map.html"></iframe>
+  </div>
+</div>
+
+
+
+
+  </div>
+</div>
+
+<div class="main-content">
+  <header>
+    <h1>Predictive Road & Incident Surveillance Management Dashboard</h1>
+  </header>
+
+<div class="dashboard">
+  <div class="tile" id="locationInfo">Loading...</div>
+  <div class="tile"><iframe id="mapFrame" src=""></iframe></div>
+  <div class="tile" id="weather">Loading weather...</div>
+
+  
+
+  <div class="tile" id="roadImageTile">
+    <img id="roadImage" class="road" src="" alt="Road Image">
+  </div>
+
+  <div class="tile" id="defectDetailTile" style="display: none;">
+    <h4><i class="fas fa-eye"></i> Defect Visualization</h4>
+    <div class="defect-images-container">
+      <img id="defectDetailImage" src="" alt="Defect Detail" class="road">
+      <img id="defectHeatmapImage" src="" alt="Defect Heatmap" class="road">
+    </div>
+  </div>
+
+  <div class="tile" id="newTile">
+    <h4><i class="fas fa-traffic-light"></i> Traffic Status</h4>
+    <div id="trafficContent" class="tile-content">
+      <p><i class="fas fa-road"></i> <strong>Road:</strong> Loading...</p>
+      <p><i class="fas fa-calendar-alt"></i> <strong>Year:</strong> ...</p>
+      <p><i class="fas fa-map"></i> <strong>Local Government Area(s):</strong> ...</p>
+      <p><i class="fas fa-car-side"></i> <strong>Avg Daily Vehicle Volume:</strong> ...</p>
+      <p><i class="fas fa-truck-moving"></i> <strong>Avg Daily Heavy Vehicles:</strong> ...</p>
+      <p><i class="fas fa-percentage"></i> <strong>% Heavy Vehicles:</strong> ...</p>
+    </div>
+  </div>
+
+  <!-- 🚧 Road Health Overview -->
+  <div class="tile" style="grid-column: 1 / -1;">
+    <h4><i class="fas fa-tachometer-alt"></i> Road Health Overview</h4>
+    <div style="display: flex; justify-content: space-around; align-items: center; width: 100%; padding: 20px 0; flex-wrap: wrap;">
+
+      <!-- Road Score Gauge -->
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+        <div style="display: flex; align-items: center; justify-content: center; height: 140px;">
+          <canvas id="gaugeCanvas" width="160" height="160"></canvas>
+        </div>
+        <div style="margin-top: -35px; font-weight: 500;">Road Score</div>
+        <div style="margin-top: 18px; font-weight: 300; font-size: 13px; text-align: center;">
+          Calculated from Weather Impact &<br>Vehicle Load Analysis
+        </div>
+      </div>
+
+      <!-- Maintenance Priority Indicator -->
+      <div style="text-align: center; width: 180px;">
+        <div style="font-size: 16px; font-weight: 500; margin-bottom: 10px;">Maintenance Priority</div>
+        <div style="font-size: 48px;">⚠️</div>
+        <div style="font-size: 14px; font-weight: bold;">URGENT</div>
+      </div>
+
+      <!-- Crack Evolution Timeline -->
+      <div style="text-align: center;">
+        <img src="static/predcrack/timeline.jpg" alt="Timeline"
+            style="height: 170px; border: 1px solid #666; border-radius: 6px;">
+        <div style="margin-top: 10px; font-weight: 500;">Crack Evolution Timeline</div>
+      </div>
+
+      <!-- Peak Months -->
+      <div style="text-align: center; width: 150px;">
+        <div style="font-size: 15px; margin-bottom: 10px;">
+          <i class="fas fa-calendar-alt"></i> <strong>Peak Months</strong>
+        </div>
+        <div style="font-size: 14px; color: #ddd; line-height: 1.8;">
+          March<br>June<br>July<br>August
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+<!-- 🌦 Weather Analytics First -->
+<div class="tile weather-widgets" id="weatherWidgets">
+  <h4><i class="fas fa-chart-line"></i> Weather Analytics</h4>
+  <div class="widgets">
+    <!-- Pressure -->
+    <div class="widget">
+      <canvas id="pressureGauge" width="100" height="100"></canvas>
+      <div id="pressureLabel" class="widget-label">Pressure</div>
+    </div>
+
+    <!-- UV Index -->
+    <div class="widget">
+      <canvas id="uvChart" width="120" height="80"></canvas>
+      <div id="uvLabel" class="widget-label">UV Index</div>
+    </div>
+
+    <!-- Wind Speed -->
+    <div class="widget">
+      <canvas id="windChart" width="120" height="120"></canvas>
+      <div id="windLabel" class="widget-label">Wind Speed</div>
+    </div>
+
+    <!-- Humidity -->
+    <div class="widget">
+      <canvas id="humidityBar" width="160" height="50"></canvas>
+      <div id="humidityLabel" class="widget-label">Humidity</div>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- 🛣️ Intelligent Road Analysis -->
+  <div class="tile" style="grid-column: 1 / -1;">
+    <h4><i class="fas fa-road"></i> Intelligent Road Analysis</h4>
+    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; width: 100%; align-items: center;">
+      
+      <!-- Details Column -->
+      <div style="font-size: 16px;">
+        <strong>Prediction Summary:</strong>
+        <p>This section provides intelligent insights from our road damage prediction model using AI-based crack detection and prediction.</p>
+        <ul>
+          <li>Detection Model: PRSIM M3-seg (Based off of YOLOv11)</li>
+          <li>Prediction Model: Linear Trajectory Extrapolation using Crack Pattern Analysis</li>
+        </ul>
+      </div>
+      
+      <!-- Image 1 -->
+      <div>
+        <img src="static\predcrack\predicted_crack_growth.jpg" alt="Predicted Crack" class="road" style="border: 1px solid #666;">
+      </div>
+      
+      <!-- Image 2 -->
+      <div>
+        <img src="static\predcrack\roadseg.jpg" alt="Overlayed Result" class="road" style="border: 1px solid #666;">
+      </div>
+      <!-- 📊 Graphical Insights -->
+      <div class="tile" style="grid-column: 1 / -1;">
+        <h4><i class="fas fa-chart-bar"></i> Graphical Insights</h4>
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; align-items: start;">
+          
+          <!-- Graph 1 -->
+          <div style="text-align: center;">
+            <img src="static\predcrack\graph1.jpg" alt="Graph 1" class="road" style="border: 1px solid #666;">
+            <div style="margin-top: 10px; font-weight: 500;">Crack Area vs Rainfall</div>
+          </div>
+          
+          <!-- Graph 2 -->
+          <div style="text-align: center;">
+            <img src="static\predcrack\graph2.jpg" alt="Graph 2" class="road" style="border: 1px solid #666;">
+            <div style="margin-top: 10px; font-weight: 500;">Crack Area vs Temperature</div>
+          </div>
+
+          <!-- Graph 3 -->
+          <div style="text-align: center;">
+            <img src="static\predcrack\graph3.jpg" alt="Graph 3" class="road" style="border: 1px solid #666;">
+            <div style="margin-top: 10px; font-weight: 500;">Crack Area vs UV Exposure</div>
+          </div>
+        </div>
+      </div>  
+    </div>
+  </div>
+  <!-- 📈 Combined Multi-Plot Analysis -->
+  <div class="tile" style="grid-column: 1 / -1;">
+    <h4><i class="fas fa-layer-group"></i> Combined Multi-Plot Graph</h4>
+    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 20px; align-items: center;">
+
+      <!-- Details Text Column -->
+      <div style="font-size: 15px; line-height: 1.6;">
+        <strong>AI Overview:</strong>
+        <p>This visualization shows a consolidated view ...</p>
+        <ul>
+          <li>Top: Seasonal Temperature Swings</li>
+          <li>Middle: Humidity & Low Rainfall Patterns</li>
+          <li>Bottom: Constant High Traffic, Negligible UV</li>
+        </ul>
+      </div>
+
+      <!-- Image -->
+      <div style="text-align: center;">
+        <img src="static/predcrack/multiplot.jpg" alt="Multi-Plot Graph" class="road" style="border: 1px solid #666;">
+        <div style="margin-top: 10px; font-weight: 500;">Environmental & Load Correlation Summary</div>
+      </div>
+    </div>
+  </div>
+
+  
+
+
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+
+
+
+      </div>
+    </div>
+
+
+
+  </div>
+</div>
+
+</div>
+
+
+<script>
+  const locations = [
+    {
+      name: "Audley Weir (South)",
+      lat: -34.0889,
+      lon: 151.0619,
+      address: "Audley Weir, Royal National Park, NSW",
+      map: "https://www.openstreetmap.org/export/embed.html?bbox=151.057%2C-34.093%2C151.067%2C-34.085&layer=mapnik&marker=-34.0889%2C151.0619",
+      roadImage: "static/AudleyWeir.jpeg",
+      roadImageDetail: "static/AWdet.jpeg"
+    },
+    {
+      name: "Great Western Highway (Katoomba)",
+      lat: -33.7107,
+      lon: 150.3119,
+      address: "Great Western Hwy, Katoomba NSW",
+      map: "https://www.openstreetmap.org/export/embed.html?bbox=150.306%2C-33.715%2C150.317%2C-33.706&layer=mapnik&marker=-33.7107%2C150.3119",
+      roadImage: "static/greatwes.jpeg",
+      roadImageDetail: "static/road2det.jpeg"
+    },
+    {
+      name: "York St and Margaret St",
+      lat: -33.865143,
+      lon: 151.206107,
+      address: "York St & Margaret St, Sydney NSW",
+      map: "https://www.openstreetmap.org/export/embed.html?bbox=151.200%2C-33.870%2C151.211%2C-33.860&layer=mapnik&marker=-33.865143%2C151.206107",
+      roadImage: "static/yorkst.jpeg",
+      roadImageDetail: "static/road3det.jpeg"
+    }
+  ];
+
+  const apiKey = 'Im2tXRYwdSVFdU6OeEpnQccRZzcc7E53';
+  let chartInstances = {};
+
+  function initializeWeatherCharts() {
+    chartInstances.uv = new Chart(document.getElementById('uvChart'), {
+      type: 'doughnut',
+      data: { datasets: [{ data: [0, 11], backgroundColor: ['#ff9800', '#333'], borderWidth: 0 }] },
+      options: {
+        rotation: -90, circumference: 180, cutout: '30%', responsive: false, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { enabled: false } }
+      }
+    });
+
+    chartInstances.wind = new Chart(document.getElementById('windChart'), {
+      type: 'doughnut',
+      data: { datasets: [{ data: [0, 100], backgroundColor: ['#03a9f4', '#333'], borderWidth: 0 }] },
+      options: {
+        cutout: '70%', responsive: false, maintainAspectRatio: false,
+        plugins: { legend: { display: false }, tooltip: { enabled: false } }
+      }
+    });
+
+    chartInstances.humidity = new Chart(document.getElementById('humidityBar'), {
+      type: 'bar',
+      data: { labels: ['Humidity'], datasets: [{ label: '', data: [0], backgroundColor: ['#4fc3f7'] }] },
+      options: {
+        indexAxis: 'y', responsive: false, maintainAspectRatio: false,
+        scales: {
+          x: { max: 100, grid: { display: false }, ticks: { color: 'white', font: { size: 10 } } },
+          y: { grid: { display: false }, ticks: { display: false } }
+        },
+        plugins: { legend: { display: false }, tooltip: { enabled: false } }
+      }
+    });
+    chartInstances.pressure = new Chart(document.getElementById('pressureGauge'), {
+      type: 'doughnut',
+      data: {
+        datasets: [{
+          data: [0, 31], // Max ~31 inHg
+          backgroundColor: ['#ffffff', '#333'],
+          borderWidth: 0
+        }]
+      },
+      options: {
+        rotation: -90,
+        circumference: 270,
+        cutout: '70%',
+        responsive: false,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { enabled: false }
+        }
+      }
+    });
+
+  }
+
+  function updateWeatherCharts(w) {
+    const uvIndex = w.uvIndex || 0;
+    const windSpeed = w.windSpeed || 0;
+    const humidity = w.humidity || 0;
+    const pressure = w.pressureSurfaceLevel || 0;
+
+    document.getElementById('uvLabel').innerText = `UV Index: ${uvIndex}`;
+    document.getElementById('windLabel').innerText = `Wind: ${windSpeed.toFixed(1)} km/h`;
+    document.getElementById('humidityLabel').innerText = `Humidity: ${humidity}%`;
+    document.getElementById('pressureLabel').innerText = `Pressure: ${pressure.toFixed(2)} inHg`;
+
+    if (chartInstances.uv) {
+      chartInstances.uv.data.datasets[0].data = [uvIndex, 11 - uvIndex];
+      chartInstances.uv.update('none');
+    }
+    if (chartInstances.wind) {
+      chartInstances.wind.data.datasets[0].data = [windSpeed, 100 - windSpeed];
+      chartInstances.wind.update('none');
+    }
+    if (chartInstances.humidity) {
+      chartInstances.humidity.data.datasets[0].data = [humidity];
+      chartInstances.humidity.update('none');
+    }
+    if (chartInstances.pressure) {
+      chartInstances.pressure.data.datasets[0].data = [pressure, 31 - pressure];
+      chartInstances.pressure.update('none');
+    }
+  }
+
+function updateDashboard() {
+  const idx = document.getElementById('locationSelector').value;
+  const loc = locations[idx];
+
+  // Update Location Info Tile
+  document.getElementById('locationInfo').innerHTML = `
+    <h4><i class="fas fa-map-marker-alt"></i> ${loc.name}</h4>
+    <div class="tile-content">
+      <p><i class="fas fa-location-dot"></i><strong>Address:</strong> ${loc.address}</p>
+      <p><i class="fas fa-globe"></i><strong>Lat:</strong> ${loc.lat}</p>
+      <p><i class="fas fa-globe"></i><strong>Lon:</strong> ${loc.lon}</p>
+    </div>
+  `;
+
+  // Update Road Image Tile
+  const roadTile = document.getElementById('roadImageTile');
+  roadTile.classList.remove('loading');
+  roadTile.innerHTML = `
+    <div style="width: 100%;">
+      <div style="font-size: 14px; font-weight: 500; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between;">
+        Click to preview analysed defect <span style="font-size: 18px;">👆</span>
+      </div>
+      <img id="roadImage" class="road" src="${loc.roadImage}" alt="Road Image">
+    </div>
+  `;
+
+  // Update Map Frame
+  document.getElementById('mapFrame').src = loc.map;
+
+  // 🔍 Load and update Traffic Status Tile
+  fetch("static/traffic_data.json")
+    .then(response => response.json())
+    .then(data => {
+      const roadName = loc.name.toLowerCase();
+      const match = data.find(entry => entry.road.toLowerCase().includes(roadName));
+
+      const trafficContent = document.getElementById("trafficContent");
+      if (match) {
+        trafficContent.innerHTML = `
+          <p><i class="fas fa-road"></i> <strong>Road:</strong> ${match.road}</p>
+          <p><i class="fas fa-calendar-alt"></i> <strong>Year:</strong> ${match.year}</p>
+          <p><i class="fas fa-map"></i> <strong>LGA(s):</strong> ${match.lga}</p>
+          <p><i class="fas fa-car-side"></i> <strong>Daily Volume:</strong> ${match.daily_vehicle_volume}</p>
+          <p><i class="fas fa-truck-moving"></i> <strong>Heavy Duty Vehicles:</strong> ${match.daily_heavy_vehicle_volume}</p>
+          <p><i class="fas fa-percentage"></i> <strong>% Heavy Duty Vehicles:</strong> ${match.percentage_heavy_vehicles}</p>
+        `;
+
+      } else {
+        trafficContent.innerHTML = `
+          <p><strong>Traffic Analysis Summary</strong></p>
+          <p><em>No data found for this location.</em></p>
+        `;
+      }
+    })
+    .catch(() => {
+      document.getElementById("trafficContent").innerHTML = `
+        <p><strong>Traffic Analysis Summary</strong></p>
+        <p><em>Error loading traffic data.</em></p>
+      `;
+    });
+
+  // 🌤️ Weather API + chart updates
+  fetch(`https://api.tomorrow.io/v4/weather/realtime?location=${loc.lat},${loc.lon}&apikey=${apiKey}`)
+    .then(res => res.json())
+    .then(data => {
+      if (data && data.data && data.data.values) {
+        const w = data.data.values;
+        document.getElementById('weather').innerHTML = `
+          <h4><i class="fas fa-cloud-sun"></i> Weather Data</h4>
+          <div class="tile-content weather-grid">
+            <span><i class="fas fa-thermometer-half"></i>Temp:</span><span>${w.temperature?.toFixed(1)}°C</span>
+            <span><i class="fas fa-tint"></i>Humidity:</span><span>${w.humidity}%</span>
+            <span><i class="fas fa-wind"></i>Wind:</span><span>${w.windSpeed?.toFixed(1)} km/h</span>
+            <span><i class="fas fa-sun"></i>UV Index:</span><span>${w.uvIndex}</span>
+            <span><i class="fas fa-cloud-showers-heavy"></i>Rain Intensity:</span><span>${w.rainIntensity?.toFixed(2)} mm/h</span>
+            <span><i class="fas fa-cloud-rain"></i>Accumulated Rain:</span><span>${w.rainAccumulation?.toFixed(2)} mm</span>
+          </div>
+        `;
+        updateWeatherCharts(w);
+      } else {
+        document.getElementById('weather').textContent = "Weather data unavailable";
+      }
+    })
+    .catch(() => {
+      document.getElementById('weather').textContent = "Error fetching weather";
+    });
+}
+
+
+
+  let imagePreviewedOnce = false;
+
+  function handleImageClick() {
+    const roadTile = document.getElementById('roadImageTile');
+    if (roadTile.classList.contains('loading')) return;
+
+    const idx = document.getElementById('locationSelector').value;
+    const loc = locations[idx];
+
+    if (!imagePreviewedOnce) {
+      roadTile.classList.add('clicked');
+      setTimeout(() => roadTile.classList.remove('clicked'), 600);
+      imagePreviewedOnce = true;
+    }
+
+    roadTile.classList.add('loading');
+    roadTile.innerHTML = '<div class="loader"></div>';
+
+    setTimeout(() => {
+      if (roadTile.classList.contains('loading')) {
+        roadTile.classList.remove('loading');
+        roadTile.innerHTML = `
+          <div style="width: 100%;">
+            <div style="font-size: 14px; font-weight: 500; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between;">
+              Analysed Crack Segmentation Preview <span style="font-size: 18px;">🧠</span>
+            </div>
+            <img id="roadImage" class="road" src="${loc.roadImageDetail}" alt="Detailed Road Image">
+          </div>
+        `;
+
+        const detailTile = document.getElementById('defectDetailTile');
+        const detailImage = document.getElementById('defectDetailImage');
+        const heatmapImage = document.getElementById('defectHeatmapImage');
+        detailTile.style.display = 'flex';
+        const defectMap = {
+          0: { seg: 'static/AWdefect_seg.png', heatmap: 'static/AWdefect_seg2.png' },
+          1: { seg: 'static/GWdefect_seg.png', heatmap: 'static/GWdefect_seg2.png' },
+          2: { seg: 'static/YSdefect_seg.png', heatmap: 'static/YSdefect_seg2.png' }
+        };
+
+        detailImage.src = defectMap[idx].seg;
+        heatmapImage.src = defectMap[idx].heatmap;
+
+      }
+    }, 3000);
+  }
+
+  function setupEventListeners() {
+    const roadTile = document.getElementById('roadImageTile');
+    roadTile.addEventListener('click', handleImageClick);
+    roadTile.style.cursor = 'pointer';
+  }
+  function drawGauge(score) {
+    const canvas = document.getElementById("gaugeCanvas");
+    const ctx = canvas.getContext("2d");
+    const radius = canvas.width / 2;
+    const startAngle = Math.PI;
+    const endAngle = 2 * Math.PI;
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // Color based on score
+    let color = "#4caf50"; // Green
+    if (score < 40) color = "#f44336"; // Red
+    else if (score < 70) color = "#ff9800"; // Yellow
+
+    // Background arc
+    ctx.beginPath();
+    ctx.arc(radius, radius, radius - 10, startAngle, endAngle);
+    ctx.strokeStyle = "#333";
+    ctx.lineWidth = 20;
+    ctx.stroke();
+
+    // Foreground arc
+    ctx.beginPath();
+    ctx.arc(radius, radius, radius - 10, startAngle, startAngle + (score / 100) * Math.PI);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 20;
+    ctx.stroke();
+
+    // Score text
+    ctx.font = "28px Segoe UI";
+    ctx.fillStyle = "white";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(score, radius, radius);
+  }
+
+  window.onload = () => {
+    drawGauge(58)
+    setupEventListeners();
+    initializeWeatherCharts();
+    updateDashboard();
+    initializeCameraMap(); // ← Add this line
+  };
+
+  const cameraData = [
+  // Inject camera coordinates here
+  { location: "Abbotsford", lat: -37.804551, lon: 144.998854 },
+  { location: "Altona North", lat: -37.837823, lon: 144.834285 },
+  { location: "Armadale", lat: -32.179189, lon: 116.106678 },
+  // Add more...
+];
+
+function initializeCameraMap() {
+  const map = L.map('cameraMap').setView([-37.81, 144.96], 7);
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors'
+  }).addTo(map);
+
+  cameraData.forEach(cam => {
+    L.circleMarker([cam.lat, cam.lon], {
+      radius: 5,
+      color: '#00ffcc',
+      fillOpacity: 0.8
+    }).bindPopup(`<b>${cam.location}</b>`).addTo(map);
+  });
+}
+
+</script>
+
+
+
+</body>
+</html>

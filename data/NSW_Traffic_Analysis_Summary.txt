@@ -1,0 +1,3835 @@
+NSW TRAFFIC DATA SUMMARY
+Number of Roads: 319
+Total Daily Vehicle Volume: 5,157,353 vehicles/day
+Total Daily Heavy Vehicle Volume: 849,159 heavy vehicles/day
+Average Daily Vehicle Volume per Road: 16,167 vehicles/day
+Average Daily Heavy Vehicle Volume per Road: 2,661 vehicles/day
+============================================================
+
+Traffic Analysis Summary
+
+Road: NETWORK CHANGE DO NOT LOAD DATA - BRADFIELD
+Suburb: DAWES POINT
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 0 vehicles/day
+ - Heavy Vehicles: 0 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CAMBRIDGE STREET
+Suburb: CANLEY HEIGHTS
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 18,915 vehicles/day
+ - Light Vehicles: 16,946 vehicles/day
+ - Heavy Vehicles: 1,969 vehicles/day
+Percentage of Heavy Vehicles: 10.41%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CAMBRIDGE STREET
+Suburb: CANLEY HEIGHTS
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 40,022 vehicles/day
+ - Light Vehicles: 35,878 vehicles/day
+ - Heavy Vehicles: 4,144 vehicles/day
+Percentage of Heavy Vehicles: 10.35%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CAMBRIDGE STREET
+Suburb: CANLEY HEIGHTS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 40,713 vehicles/day
+ - Light Vehicles: 36,456 vehicles/day
+ - Heavy Vehicles: 4,257 vehicles/day
+Percentage of Heavy Vehicles: 10.46%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW SOUTH HEAD ROAD
+Suburb: EDGECLIFF
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 69,656 vehicles/day
+ - Light Vehicles: 64,411 vehicles/day
+ - Heavy Vehicles: 5,245 vehicles/day
+Percentage of Heavy Vehicles: 7.53%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW SOUTH HEAD ROAD
+Suburb: EDGECLIFF
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 30,386 vehicles/day
+ - Light Vehicles: 27,862 vehicles/day
+ - Heavy Vehicles: 2,524 vehicles/day
+Percentage of Heavy Vehicles: 8.31%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW SOUTH HEAD ROAD
+Suburb: EDGECLIFF
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 39,270 vehicles/day
+ - Light Vehicles: 36,549 vehicles/day
+ - Heavy Vehicles: 2,721 vehicles/day
+Percentage of Heavy Vehicles: 6.93%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 1
+Suburb: BROWNSVILLE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 41,589 vehicles/day
+ - Light Vehicles: 34,562 vehicles/day
+ - Heavy Vehicles: 7,027 vehicles/day
+Percentage of Heavy Vehicles: 16.90%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 1
+Suburb: BROWNSVILLE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 41,877 vehicles/day
+ - Light Vehicles: 34,493 vehicles/day
+ - Heavy Vehicles: 7,384 vehicles/day
+Percentage of Heavy Vehicles: 17.63%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 1
+Suburb: BROWNSVILLE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 83,466 vehicles/day
+ - Light Vehicles: 69,055 vehicles/day
+ - Heavy Vehicles: 14,411 vehicles/day
+Percentage of Heavy Vehicles: 17.27%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 2
+Suburb: DAPTO
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 28,055 vehicles/day
+ - Light Vehicles: 22,370 vehicles/day
+ - Heavy Vehicles: 5,685 vehicles/day
+Percentage of Heavy Vehicles: 20.26%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 2
+Suburb: DAPTO
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 26,410 vehicles/day
+ - Light Vehicles: 20,694 vehicles/day
+ - Heavy Vehicles: 5,716 vehicles/day
+Percentage of Heavy Vehicles: 21.64%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 2
+Suburb: DAPTO
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 54,465 vehicles/day
+ - Light Vehicles: 43,064 vehicles/day
+ - Heavy Vehicles: 11,401 vehicles/day
+Percentage of Heavy Vehicles: 20.93%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 3
+Suburb: JASPERS BRUSH
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 12,774 vehicles/day
+ - Light Vehicles: 9,821 vehicles/day
+ - Heavy Vehicles: 2,953 vehicles/day
+Percentage of Heavy Vehicles: 23.12%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 3
+Suburb: JASPERS BRUSH
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 12,681 vehicles/day
+ - Light Vehicles: 9,694 vehicles/day
+ - Heavy Vehicles: 2,987 vehicles/day
+Percentage of Heavy Vehicles: 23.55%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 3
+Suburb: JASPERS BRUSH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 25,455 vehicles/day
+ - Light Vehicles: 19,515 vehicles/day
+ - Heavy Vehicles: 5,940 vehicles/day
+Percentage of Heavy Vehicles: 23.34%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 4
+Suburb: NOWRA HILL
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 12,807 vehicles/day
+ - Light Vehicles: 10,586 vehicles/day
+ - Heavy Vehicles: 2,221 vehicles/day
+Percentage of Heavy Vehicles: 17.34%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 4
+Suburb: NOWRA HILL
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 13,973 vehicles/day
+ - Light Vehicles: 11,430 vehicles/day
+ - Heavy Vehicles: 2,543 vehicles/day
+Percentage of Heavy Vehicles: 18.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTHERN FWY - SITE 4
+Suburb: NOWRA HILL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 26,780 vehicles/day
+ - Light Vehicles: 22,016 vehicles/day
+ - Heavy Vehicles: 4,764 vehicles/day
+Percentage of Heavy Vehicles: 17.79%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WENTWORTH
+Suburb: PAGEWOOD
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 42,529 vehicles/day
+ - Heavy Vehicles: 10,721 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WENTWORTH
+Suburb: PAGEWOOD
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 23,005 vehicles/day
+ - Heavy Vehicles: 5,482 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WENTWORTH
+Suburb: PAGEWOOD
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 19,524 vehicles/day
+ - Heavy Vehicles: 5,239 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY
+Suburb: NEUTRAL BAY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 38,760 vehicles/day
+ - Heavy Vehicles: 10,272 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY
+Suburb: NEUTRAL BAY
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 26,063 vehicles/day
+ - Heavy Vehicles: 8,843 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY
+Suburb: NEUTRAL BAY
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 12,697 vehicles/day
+ - Heavy Vehicles: 1,429 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY ROAD
+Suburb: MOSMAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 39,814 vehicles/day
+ - Heavy Vehicles: 6,079 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY ROAD
+Suburb: MOSMAN
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 22,136 vehicles/day
+ - Heavy Vehicles: 2,581 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MILITARY ROAD
+Suburb: MOSMAN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 17,678 vehicles/day
+ - Heavy Vehicles: 3,498 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MARSH STREET
+Suburb: ARNCLIFFE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 52,858 vehicles/day
+ - Light Vehicles: 50,144 vehicles/day
+ - Heavy Vehicles: 2,714 vehicles/day
+Percentage of Heavy Vehicles: 5.13%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MARSH STREET
+Suburb: ARNCLIFFE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 24,454 vehicles/day
+ - Light Vehicles: 23,124 vehicles/day
+ - Heavy Vehicles: 1,330 vehicles/day
+Percentage of Heavy Vehicles: 5.44%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MARSH STREET
+Suburb: ARNCLIFFE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 28,404 vehicles/day
+ - Light Vehicles: 27,020 vehicles/day
+ - Heavy Vehicles: 1,384 vehicles/day
+Percentage of Heavy Vehicles: 4.87%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CANTERBURY
+Suburb: CANTERBURY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 33,922 vehicles/day
+ - Light Vehicles: 31,408 vehicles/day
+ - Heavy Vehicles: 2,514 vehicles/day
+Percentage of Heavy Vehicles: 7.41%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CANTERBURY
+Suburb: CANTERBURY
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 11,538 vehicles/day
+ - Light Vehicles: 10,751 vehicles/day
+ - Heavy Vehicles: 787 vehicles/day
+Percentage of Heavy Vehicles: 6.82%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CANTERBURY
+Suburb: CANTERBURY
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 22,384 vehicles/day
+ - Light Vehicles: 20,657 vehicles/day
+ - Heavy Vehicles: 1,727 vehicles/day
+Percentage of Heavy Vehicles: 7.72%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: ROBERTS
+Suburb: STRATHFIELD
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 15,647 vehicles/day
+ - Light Vehicles: 13,105 vehicles/day
+ - Heavy Vehicles: 2,542 vehicles/day
+Percentage of Heavy Vehicles: 16.25%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: ROBERTS
+Suburb: STRATHFIELD
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 45,861 vehicles/day
+ - Light Vehicles: 41,295 vehicles/day
+ - Heavy Vehicles: 4,566 vehicles/day
+Percentage of Heavy Vehicles: 9.96%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: ROBERTS
+Suburb: STRATHFIELD
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 61,508 vehicles/day
+ - Light Vehicles: 54,400 vehicles/day
+ - Heavy Vehicles: 7,108 vehicles/day
+Percentage of Heavy Vehicles: 11.56%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONCORD ROAD
+Suburb: RHODES
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 48,204 vehicles/day
+ - Light Vehicles: 43,912 vehicles/day
+ - Heavy Vehicles: 4,292 vehicles/day
+Percentage of Heavy Vehicles: 8.90%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONCORD ROAD
+Suburb: RHODES
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 47,214 vehicles/day
+ - Light Vehicles: 43,161 vehicles/day
+ - Heavy Vehicles: 4,053 vehicles/day
+Percentage of Heavy Vehicles: 8.58%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONCORD ROAD
+Suburb: RHODES
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 95,418 vehicles/day
+ - Light Vehicles: 87,073 vehicles/day
+ - Heavy Vehicles: 8,345 vehicles/day
+Percentage of Heavy Vehicles: 8.75%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HOMEBUSH BAY
+Suburb: RHODES
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 31,551 vehicles/day
+ - Heavy Vehicles: 7,274 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HOMEBUSH BAY
+Suburb: RHODES
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 19,547 vehicles/day
+ - Heavy Vehicles: 4,808 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HOMEBUSH BAY
+Suburb: RHODES
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 51,098 vehicles/day
+ - Heavy Vehicles: 12,082 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA
+Suburb: MISSING
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 62,816 vehicles/day
+ - Heavy Vehicles: 5,082 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA
+Suburb: MISSING
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 27,103 vehicles/day
+ - Heavy Vehicles: 3,235 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA
+Suburb: MISSING
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 35,713 vehicles/day
+ - Heavy Vehicles: 1,847 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BURNS BAY ROAD
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 19,180 vehicles/day
+ - Light Vehicles: 17,840 vehicles/day
+ - Heavy Vehicles: 1,340 vehicles/day
+Percentage of Heavy Vehicles: 6.99%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BURNS BAY ROAD
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 9,608 vehicles/day
+ - Light Vehicles: 8,954 vehicles/day
+ - Heavy Vehicles: 654 vehicles/day
+Percentage of Heavy Vehicles: 6.81%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BURNS BAY ROAD
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 28,788 vehicles/day
+ - Light Vehicles: 26,794 vehicles/day
+ - Heavy Vehicles: 1,994 vehicles/day
+Percentage of Heavy Vehicles: 6.93%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: LANE COVE
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 17,198 vehicles/day
+ - Heavy Vehicles: 2,589 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: LANE COVE
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 11,990 vehicles/day
+ - Heavy Vehicles: 1,199 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: LANE COVE
+Suburb: LANE COVE WEST
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 5,208 vehicles/day
+ - Heavy Vehicles: 1,390 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOWBRAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 12,162 vehicles/day
+ - Heavy Vehicles: 1,063 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOWBRAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 6,235 vehicles/day
+ - Heavy Vehicles: 793 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOWBRAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 5,927 vehicles/day
+ - Heavy Vehicles: 270 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 20,517 vehicles/day
+ - Heavy Vehicles: 1,661 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 22,280 vehicles/day
+ - Heavy Vehicles: 1,999 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: LANE COVE NORTH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 42,797 vehicles/day
+ - Heavy Vehicles: 3,660 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONDAMINE STREET
+Suburb: MANLY VALE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 10,099 vehicles/day
+ - Light Vehicles: 10,086 vehicles/day
+ - Heavy Vehicles: 13 vehicles/day
+Percentage of Heavy Vehicles: 0.13%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONDAMINE STREET
+Suburb: MANLY VALE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 19,621 vehicles/day
+ - Light Vehicles: 19,567 vehicles/day
+ - Heavy Vehicles: 54 vehicles/day
+Percentage of Heavy Vehicles: 0.28%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CONDAMINE STREET
+Suburb: MANLY VALE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 29,720 vehicles/day
+ - Light Vehicles: 29,653 vehicles/day
+ - Heavy Vehicles: 67 vehicles/day
+Percentage of Heavy Vehicles: 0.23%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: YANAGANG
+Suburb: WATERFALL
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 17,320 vehicles/day
+ - Heavy Vehicles: 5,089 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: YANAGANG
+Suburb: WATERFALL
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 937 vehicles/day
+ - Heavy Vehicles: 1,732 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: YANAGANG
+Suburb: WATERFALL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 18,257 vehicles/day
+ - Heavy Vehicles: 6,821 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PARRAMATTA ROAD
+Suburb: AUBURN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 46,517 vehicles/day
+ - Light Vehicles: 42,435 vehicles/day
+ - Heavy Vehicles: 4,082 vehicles/day
+Percentage of Heavy Vehicles: 8.78%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PARRAMATTA ROAD
+Suburb: AUBURN
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 23,445 vehicles/day
+ - Light Vehicles: 21,573 vehicles/day
+ - Heavy Vehicles: 1,872 vehicles/day
+Percentage of Heavy Vehicles: 7.98%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PARRAMATTA ROAD
+Suburb: AUBURN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 23,072 vehicles/day
+ - Light Vehicles: 20,862 vehicles/day
+ - Heavy Vehicles: 2,210 vehicles/day
+Percentage of Heavy Vehicles: 9.58%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BRIENS ROAD
+Suburb: NORTHMEAD
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 82,015 vehicles/day
+ - Light Vehicles: 74,018 vehicles/day
+ - Heavy Vehicles: 7,997 vehicles/day
+Percentage of Heavy Vehicles: 9.75%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BRIENS ROAD
+Suburb: NORTHMEAD
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 38,639 vehicles/day
+ - Light Vehicles: 34,701 vehicles/day
+ - Heavy Vehicles: 3,938 vehicles/day
+Percentage of Heavy Vehicles: 10.19%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BRIENS ROAD
+Suburb: NORTHMEAD
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 43,376 vehicles/day
+ - Light Vehicles: 39,317 vehicles/day
+ - Heavy Vehicles: 4,059 vehicles/day
+Percentage of Heavy Vehicles: 9.36%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HART DRIVE
+Suburb: CONSTITUTION HILL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 1,380 vehicles/day
+ - Heavy Vehicles: 369 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HART DRIVE
+Suburb: CONSTITUTION HILL
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 1,326 vehicles/day
+ - Heavy Vehicles: 305 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HART DRIVE
+Suburb: CONSTITUTION HILL
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 54 vehicles/day
+ - Heavy Vehicles: 64 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SILVERWATER ROAD
+Suburb: RYDALMERE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 33,660 vehicles/day
+ - Light Vehicles: 30,270 vehicles/day
+ - Heavy Vehicles: 3,390 vehicles/day
+Percentage of Heavy Vehicles: 10.07%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SILVERWATER ROAD
+Suburb: RYDALMERE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 32,818 vehicles/day
+ - Light Vehicles: 29,441 vehicles/day
+ - Heavy Vehicles: 3,377 vehicles/day
+Percentage of Heavy Vehicles: 10.29%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SILVERWATER ROAD
+Suburb: RYDALMERE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 66,478 vehicles/day
+ - Light Vehicles: 59,711 vehicles/day
+ - Heavy Vehicles: 6,767 vehicles/day
+Percentage of Heavy Vehicles: 10.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA ROAD
+Suburb: RYDE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 105,272 vehicles/day
+ - Light Vehicles: 97,712 vehicles/day
+ - Heavy Vehicles: 7,560 vehicles/day
+Percentage of Heavy Vehicles: 7.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA ROAD
+Suburb: RYDE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 55,819 vehicles/day
+ - Light Vehicles: 52,104 vehicles/day
+ - Heavy Vehicles: 3,715 vehicles/day
+Percentage of Heavy Vehicles: 6.66%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA ROAD
+Suburb: RYDE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 49,453 vehicles/day
+ - Light Vehicles: 45,608 vehicles/day
+ - Heavy Vehicles: 3,845 vehicles/day
+Percentage of Heavy Vehicles: 7.78%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: WARRAWEE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 30,140 vehicles/day
+ - Light Vehicles: 27,502 vehicles/day
+ - Heavy Vehicles: 2,638 vehicles/day
+Percentage of Heavy Vehicles: 8.75%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: WARRAWEE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 30,271 vehicles/day
+ - Light Vehicles: 27,556 vehicles/day
+ - Heavy Vehicles: 2,715 vehicles/day
+Percentage of Heavy Vehicles: 8.97%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: WARRAWEE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 60,411 vehicles/day
+ - Light Vehicles: 55,058 vehicles/day
+ - Heavy Vehicles: 5,353 vehicles/day
+Percentage of Heavy Vehicles: 8.86%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: GORDON
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 22,071 vehicles/day
+ - Light Vehicles: 20,758 vehicles/day
+ - Heavy Vehicles: 1,313 vehicles/day
+Percentage of Heavy Vehicles: 5.95%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: GORDON
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 21,700 vehicles/day
+ - Light Vehicles: 20,179 vehicles/day
+ - Heavy Vehicles: 1,521 vehicles/day
+Percentage of Heavy Vehicles: 7.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: GORDON
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 43,771 vehicles/day
+ - Light Vehicles: 40,937 vehicles/day
+ - Heavy Vehicles: 2,834 vehicles/day
+Percentage of Heavy Vehicles: 6.47%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PITTWATER ROAD
+Suburb: COLLAROY
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 17,543 vehicles/day
+ - Light Vehicles: 15,867 vehicles/day
+ - Heavy Vehicles: 1,676 vehicles/day
+Percentage of Heavy Vehicles: 9.55%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PITTWATER ROAD
+Suburb: COLLAROY
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 16,876 vehicles/day
+ - Light Vehicles: 15,559 vehicles/day
+ - Heavy Vehicles: 1,317 vehicles/day
+Percentage of Heavy Vehicles: 7.80%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PITTWATER ROAD
+Suburb: COLLAROY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 34,419 vehicles/day
+ - Light Vehicles: 31,426 vehicles/day
+ - Heavy Vehicles: 2,993 vehicles/day
+Percentage of Heavy Vehicles: 8.70%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONA VALE ROAD
+Suburb: INGLESIDE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 31,610 vehicles/day
+ - Light Vehicles: 28,102 vehicles/day
+ - Heavy Vehicles: 3,508 vehicles/day
+Percentage of Heavy Vehicles: 11.10%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONA VALE ROAD
+Suburb: INGLESIDE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 15,579 vehicles/day
+ - Light Vehicles: 13,975 vehicles/day
+ - Heavy Vehicles: 1,604 vehicles/day
+Percentage of Heavy Vehicles: 10.30%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONA VALE ROAD
+Suburb: INGLESIDE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 16,031 vehicles/day
+ - Light Vehicles: 14,127 vehicles/day
+ - Heavy Vehicles: 1,904 vehicles/day
+Percentage of Heavy Vehicles: 11.88%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FOREST WAY
+Suburb: BELROSE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 13,967 vehicles/day
+ - Heavy Vehicles: 1,592 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FOREST WAY
+Suburb: BELROSE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 8,028 vehicles/day
+ - Heavy Vehicles: 1,129 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FOREST WAY
+Suburb: BELROSE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 21,995 vehicles/day
+ - Heavy Vehicles: 2,721 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: MEADOW FLAT
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 8,735 vehicles/day
+ - Light Vehicles: 6,778 vehicles/day
+ - Heavy Vehicles: 1,957 vehicles/day
+Percentage of Heavy Vehicles: 22.40%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: MEADOW FLAT
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 4,355 vehicles/day
+ - Light Vehicles: 3,393 vehicles/day
+ - Heavy Vehicles: 962 vehicles/day
+Percentage of Heavy Vehicles: 22.09%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: MEADOW FLAT
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 4,380 vehicles/day
+ - Light Vehicles: 3,385 vehicles/day
+ - Heavy Vehicles: 995 vehicles/day
+Percentage of Heavy Vehicles: 22.72%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SYDNEY ROAD
+Suburb: RAGLAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 9,789 vehicles/day
+ - Light Vehicles: 7,710 vehicles/day
+ - Heavy Vehicles: 2,079 vehicles/day
+Percentage of Heavy Vehicles: 21.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SYDNEY ROAD
+Suburb: RAGLAN
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 4,882 vehicles/day
+ - Light Vehicles: 3,847 vehicles/day
+ - Heavy Vehicles: 1,035 vehicles/day
+Percentage of Heavy Vehicles: 21.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SYDNEY ROAD
+Suburb: RAGLAN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 4,907 vehicles/day
+ - Light Vehicles: 3,863 vehicles/day
+ - Heavy Vehicles: 1,044 vehicles/day
+Percentage of Heavy Vehicles: 21.28%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FEDERAL HIGHWAY
+Suburb: YARRA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 8,073 vehicles/day
+ - Light Vehicles: 6,668 vehicles/day
+ - Heavy Vehicles: 1,405 vehicles/day
+Percentage of Heavy Vehicles: 17.40%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FEDERAL HIGHWAY
+Suburb: COLLECTOR
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 7,673 vehicles/day
+ - Light Vehicles: 6,362 vehicles/day
+ - Heavy Vehicles: 1,311 vehicles/day
+Percentage of Heavy Vehicles: 17.09%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: COOMA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,627 vehicles/day
+ - Light Vehicles: 2,105 vehicles/day
+ - Heavy Vehicles: 522 vehicles/day
+Percentage of Heavy Vehicles: 19.87%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: COOMA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,572 vehicles/day
+ - Light Vehicles: 2,100 vehicles/day
+ - Heavy Vehicles: 472 vehicles/day
+Percentage of Heavy Vehicles: 18.35%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: COOMA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,199 vehicles/day
+ - Light Vehicles: 4,205 vehicles/day
+ - Heavy Vehicles: 994 vehicles/day
+Percentage of Heavy Vehicles: 19.12%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: BREDBO
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,626 vehicles/day
+ - Light Vehicles: 2,140 vehicles/day
+ - Heavy Vehicles: 486 vehicles/day
+Percentage of Heavy Vehicles: 18.51%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: BREDBO
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,444 vehicles/day
+ - Light Vehicles: 1,981 vehicles/day
+ - Heavy Vehicles: 463 vehicles/day
+Percentage of Heavy Vehicles: 18.94%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MONARO HIGHWAY
+Suburb: BREDBO
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,070 vehicles/day
+ - Light Vehicles: 4,121 vehicles/day
+ - Heavy Vehicles: 949 vehicles/day
+Percentage of Heavy Vehicles: 18.72%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: NABIAC
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 10,629 vehicles/day
+ - Light Vehicles: 8,162 vehicles/day
+ - Heavy Vehicles: 2,467 vehicles/day
+Percentage of Heavy Vehicles: 23.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: NABIAC
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 10,935 vehicles/day
+ - Light Vehicles: 8,399 vehicles/day
+ - Heavy Vehicles: 2,536 vehicles/day
+Percentage of Heavy Vehicles: 23.19%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: NABIAC
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 21,564 vehicles/day
+ - Light Vehicles: 16,561 vehicles/day
+ - Heavy Vehicles: 5,003 vehicles/day
+Percentage of Heavy Vehicles: 23.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: KIWARRAK
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 12,643 vehicles/day
+ - Light Vehicles: 9,914 vehicles/day
+ - Heavy Vehicles: 2,729 vehicles/day
+Percentage of Heavy Vehicles: 21.59%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: KIWARRAK
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 13,179 vehicles/day
+ - Light Vehicles: 10,410 vehicles/day
+ - Heavy Vehicles: 2,769 vehicles/day
+Percentage of Heavy Vehicles: 21.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: KIWARRAK
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 25,822 vehicles/day
+ - Light Vehicles: 20,324 vehicles/day
+ - Heavy Vehicles: 5,498 vehicles/day
+Percentage of Heavy Vehicles: 21.29%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MACLEAY VALLEY WAY
+Suburb: SOUTH KEMPSEY
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 3,966 vehicles/day
+ - Light Vehicles: 3,352 vehicles/day
+ - Heavy Vehicles: 614 vehicles/day
+Percentage of Heavy Vehicles: 15.48%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MACLEAY VALLEY WAY
+Suburb: SOUTH KEMPSEY
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 4,002 vehicles/day
+ - Light Vehicles: 3,399 vehicles/day
+ - Heavy Vehicles: 603 vehicles/day
+Percentage of Heavy Vehicles: 15.07%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MACLEAY VALLEY WAY
+Suburb: SOUTH KEMPSEY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 7,968 vehicles/day
+ - Light Vehicles: 6,751 vehicles/day
+ - Heavy Vehicles: 1,217 vehicles/day
+Percentage of Heavy Vehicles: 15.27%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: BLACKMANS POINT
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 1,228 vehicles/day
+ - Light Vehicles: 984 vehicles/day
+ - Heavy Vehicles: 244 vehicles/day
+Percentage of Heavy Vehicles: 19.87%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: BLACKMANS POINT
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 1,209 vehicles/day
+ - Light Vehicles: 971 vehicles/day
+ - Heavy Vehicles: 238 vehicles/day
+Percentage of Heavy Vehicles: 19.69%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: BLACKMANS POINT
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 2,437 vehicles/day
+ - Light Vehicles: 1,955 vehicles/day
+ - Heavy Vehicles: 482 vehicles/day
+Percentage of Heavy Vehicles: 19.78%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: EUMUNGERIE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,763 vehicles/day
+ - Light Vehicles: 1,831 vehicles/day
+ - Heavy Vehicles: 932 vehicles/day
+Percentage of Heavy Vehicles: 33.73%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: EUMUNGERIE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,736 vehicles/day
+ - Light Vehicles: 1,850 vehicles/day
+ - Heavy Vehicles: 886 vehicles/day
+Percentage of Heavy Vehicles: 32.38%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: EUMUNGERIE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,499 vehicles/day
+ - Light Vehicles: 3,681 vehicles/day
+ - Heavy Vehicles: 1,818 vehicles/day
+Percentage of Heavy Vehicles: 33.06%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: GILGANDRA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,695 vehicles/day
+ - Light Vehicles: 1,716 vehicles/day
+ - Heavy Vehicles: 979 vehicles/day
+Percentage of Heavy Vehicles: 36.33%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: GILGANDRA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,676 vehicles/day
+ - Light Vehicles: 1,766 vehicles/day
+ - Heavy Vehicles: 910 vehicles/day
+Percentage of Heavy Vehicles: 34.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: GILGANDRA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,371 vehicles/day
+ - Light Vehicles: 3,482 vehicles/day
+ - Heavy Vehicles: 1,889 vehicles/day
+Percentage of Heavy Vehicles: 35.17%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: TOMINGLEY
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,559 vehicles/day
+ - Light Vehicles: 1,592 vehicles/day
+ - Heavy Vehicles: 967 vehicles/day
+Percentage of Heavy Vehicles: 37.79%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: TOMINGLEY
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,425 vehicles/day
+ - Light Vehicles: 1,522 vehicles/day
+ - Heavy Vehicles: 903 vehicles/day
+Percentage of Heavy Vehicles: 37.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: TOMINGLEY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,984 vehicles/day
+ - Light Vehicles: 3,114 vehicles/day
+ - Heavy Vehicles: 1,870 vehicles/day
+Percentage of Heavy Vehicles: 37.52%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: GUNNEDAH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 3,508 vehicles/day
+ - Light Vehicles: 2,699 vehicles/day
+ - Heavy Vehicles: 809 vehicles/day
+Percentage of Heavy Vehicles: 23.06%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: GUNNEDAH
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,757 vehicles/day
+ - Light Vehicles: 1,356 vehicles/day
+ - Heavy Vehicles: 401 vehicles/day
+Percentage of Heavy Vehicles: 22.82%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: GUNNEDAH
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,751 vehicles/day
+ - Light Vehicles: 1,343 vehicles/day
+ - Heavy Vehicles: 408 vehicles/day
+Percentage of Heavy Vehicles: 23.30%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: WESTDALE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 2,938 vehicles/day
+ - Light Vehicles: 2,203 vehicles/day
+ - Heavy Vehicles: 735 vehicles/day
+Percentage of Heavy Vehicles: 25.02%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: WESTDALE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,473 vehicles/day
+ - Light Vehicles: 1,114 vehicles/day
+ - Heavy Vehicles: 359 vehicles/day
+Percentage of Heavy Vehicles: 24.37%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: WESTDALE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,465 vehicles/day
+ - Light Vehicles: 1,089 vehicles/day
+ - Heavy Vehicles: 376 vehicles/day
+Percentage of Heavy Vehicles: 25.67%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: BECTIVE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 3,648 vehicles/day
+ - Light Vehicles: 2,765 vehicles/day
+ - Heavy Vehicles: 883 vehicles/day
+Percentage of Heavy Vehicles: 24.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: BECTIVE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,834 vehicles/day
+ - Light Vehicles: 1,392 vehicles/day
+ - Heavy Vehicles: 442 vehicles/day
+Percentage of Heavy Vehicles: 24.10%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OXLEY HIGHWAY
+Suburb: BECTIVE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,814 vehicles/day
+ - Light Vehicles: 1,373 vehicles/day
+ - Heavy Vehicles: 441 vehicles/day
+Percentage of Heavy Vehicles: 24.31%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: VERGES CREEK
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 6,535 vehicles/day
+ - Light Vehicles: 4,685 vehicles/day
+ - Heavy Vehicles: 1,850 vehicles/day
+Percentage of Heavy Vehicles: 28.31%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: VERGES CREEK
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 6,309 vehicles/day
+ - Light Vehicles: 4,516 vehicles/day
+ - Heavy Vehicles: 1,793 vehicles/day
+Percentage of Heavy Vehicles: 28.42%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FAIRFIELD STREET
+Suburb: FAIRFIELD EAST
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 20,312 vehicles/day
+ - Light Vehicles: 18,415 vehicles/day
+ - Heavy Vehicles: 1,897 vehicles/day
+Percentage of Heavy Vehicles: 9.34%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FAIRFIELD STREET
+Suburb: FAIRFIELD EAST
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 10,550 vehicles/day
+ - Light Vehicles: 9,407 vehicles/day
+ - Heavy Vehicles: 1,143 vehicles/day
+Percentage of Heavy Vehicles: 10.83%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: FAIRFIELD STREET
+Suburb: FAIRFIELD EAST
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 9,762 vehicles/day
+ - Light Vehicles: 9,008 vehicles/day
+ - Heavy Vehicles: 754 vehicles/day
+Percentage of Heavy Vehicles: 7.72%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: SOUTH WENTWORTHVILLE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 33,434 vehicles/day
+ - Light Vehicles: 31,338 vehicles/day
+ - Heavy Vehicles: 2,096 vehicles/day
+Percentage of Heavy Vehicles: 6.27%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: SOUTH WENTWORTHVILLE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 27,383 vehicles/day
+ - Light Vehicles: 25,335 vehicles/day
+ - Heavy Vehicles: 2,048 vehicles/day
+Percentage of Heavy Vehicles: 7.48%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: SOUTH WENTWORTHVILLE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 17,568 vehicles/day
+ - Light Vehicles: 16,428 vehicles/day
+ - Heavy Vehicles: 1,140 vehicles/day
+Percentage of Heavy Vehicles: 6.49%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SILVERWATER ROAD
+Suburb: AUBURN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 21,191 vehicles/day
+ - Light Vehicles: 18,949 vehicles/day
+ - Heavy Vehicles: 2,242 vehicles/day
+Percentage of Heavy Vehicles: 10.58%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HAWKESBURY ROAD
+Suburb: MERRYLANDS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 28,771 vehicles/day
+ - Light Vehicles: 27,066 vehicles/day
+ - Heavy Vehicles: 1,705 vehicles/day
+Percentage of Heavy Vehicles: 5.93%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HAWKESBURY ROAD
+Suburb: MERRYLANDS
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 14,815 vehicles/day
+ - Light Vehicles: 13,885 vehicles/day
+ - Heavy Vehicles: 930 vehicles/day
+Percentage of Heavy Vehicles: 6.28%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HAWKESBURY ROAD
+Suburb: MERRYLANDS
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 13,956 vehicles/day
+ - Light Vehicles: 13,181 vehicles/day
+ - Heavy Vehicles: 775 vehicles/day
+Percentage of Heavy Vehicles: 5.55%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTH DOWLING STREET
+Suburb: SURRY HILLS
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 13,405 vehicles/day
+ - Light Vehicles: 12,449 vehicles/day
+ - Heavy Vehicles: 956 vehicles/day
+Percentage of Heavy Vehicles: 7.13%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SOUTH DOWLING STREET
+Suburb: SURRY HILLS
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 8,311 vehicles/day
+ - Light Vehicles: 7,709 vehicles/day
+ - Heavy Vehicles: 602 vehicles/day
+Percentage of Heavy Vehicles: 7.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PAGES ROAD
+Suburb: ST MARYS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 21,567 vehicles/day
+ - Light Vehicles: 19,623 vehicles/day
+ - Heavy Vehicles: 1,944 vehicles/day
+Percentage of Heavy Vehicles: 9.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PAGES ROAD
+Suburb: ST MARYS
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 10,412 vehicles/day
+ - Light Vehicles: 9,429 vehicles/day
+ - Heavy Vehicles: 983 vehicles/day
+Percentage of Heavy Vehicles: 9.44%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PAGES ROAD
+Suburb: ST MARYS
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 11,155 vehicles/day
+ - Light Vehicles: 10,194 vehicles/day
+ - Heavy Vehicles: 961 vehicles/day
+Percentage of Heavy Vehicles: 8.61%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: KINGSWAY
+Suburb: MIRANDA
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 20,735 vehicles/day
+ - Light Vehicles: 19,084 vehicles/day
+ - Heavy Vehicles: 1,651 vehicles/day
+Percentage of Heavy Vehicles: 7.96%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PRINCES HIGHWAY
+Suburb: ROCKDALE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 20,390 vehicles/day
+ - Light Vehicles: 19,328 vehicles/day
+ - Heavy Vehicles: 1,062 vehicles/day
+Percentage of Heavy Vehicles: 5.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW SOUTH HEAD ROAD
+Suburb: DARLINGHURST
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 40,593 vehicles/day
+ - Light Vehicles: 37,486 vehicles/day
+ - Heavy Vehicles: 3,107 vehicles/day
+Percentage of Heavy Vehicles: 7.65%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SHOWGROUND ROAD
+Suburb: CASTLE HILL
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 18,288 vehicles/day
+ - Light Vehicles: 17,437 vehicles/day
+ - Heavy Vehicles: 851 vehicles/day
+Percentage of Heavy Vehicles: 4.65%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: OLYMPIC DRIVE
+Suburb: LIDCOMBE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 19,973 vehicles/day
+ - Light Vehicles: 17,316 vehicles/day
+ - Heavy Vehicles: 2,657 vehicles/day
+Percentage of Heavy Vehicles: 13.30%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PENNANT HILLS ROAD
+Suburb: PENNANT HILLS
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 20,105 vehicles/day
+ - Light Vehicles: 18,190 vehicles/day
+ - Heavy Vehicles: 1,915 vehicles/day
+Percentage of Heavy Vehicles: 9.52%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: KINGSWAY
+Suburb: WOOLOOWARE
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 17,200 vehicles/day
+ - Light Vehicles: 15,899 vehicles/day
+ - Heavy Vehicles: 1,301 vehicles/day
+Percentage of Heavy Vehicles: 7.56%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA ROAD
+Suburb: ROZELLE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 12,432 vehicles/day
+ - Light Vehicles: 11,206 vehicles/day
+ - Heavy Vehicles: 1,226 vehicles/day
+Percentage of Heavy Vehicles: 9.86%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: BLACKTOWN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 9,731 vehicles/day
+ - Light Vehicles: 8,657 vehicles/day
+ - Heavy Vehicles: 1,074 vehicles/day
+Percentage of Heavy Vehicles: 11.04%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: JERSEY ROAD
+Suburb: SOUTH WENTWORTHVILLE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 32,591 vehicles/day
+ - Light Vehicles: 27,779 vehicles/day
+ - Heavy Vehicles: 4,812 vehicles/day
+Percentage of Heavy Vehicles: 14.76%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: RYDE ROAD
+Suburb: WEST PYMBLE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 36,388 vehicles/day
+ - Light Vehicles: 33,319 vehicles/day
+ - Heavy Vehicles: 3,069 vehicles/day
+Percentage of Heavy Vehicles: 8.43%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR ROAD
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 21,127 vehicles/day
+ - Light Vehicles: 19,405 vehicles/day
+ - Heavy Vehicles: 1,722 vehicles/day
+Percentage of Heavy Vehicles: 8.15%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR ROAD
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 19,967 vehicles/day
+ - Light Vehicles: 18,322 vehicles/day
+ - Heavy Vehicles: 1,645 vehicles/day
+Percentage of Heavy Vehicles: 8.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR ROAD
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 41,094 vehicles/day
+ - Light Vehicles: 37,727 vehicles/day
+ - Heavy Vehicles: 3,367 vehicles/day
+Percentage of Heavy Vehicles: 8.19%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 4,363 vehicles/day
+ - Heavy Vehicles: 2,863 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 17,964 vehicles/day
+ - Heavy Vehicles: 2,393 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WINDSOR
+Suburb: BAULKHAM HILLS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 22,327 vehicles/day
+ - Heavy Vehicles: 5,256 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STEWART AVENUE
+Suburb: HAMILTON EAST
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 10,404 vehicles/day
+ - Light Vehicles: 9,395 vehicles/day
+ - Heavy Vehicles: 1,009 vehicles/day
+Percentage of Heavy Vehicles: 9.70%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GLADSTONE AVENUE
+Suburb: WOLLONGONG
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 6,004 vehicles/day
+ - Light Vehicles: 5,669 vehicles/day
+ - Heavy Vehicles: 335 vehicles/day
+Percentage of Heavy Vehicles: 5.58%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PRINCES HIGHWAY
+Suburb: UNANDERRA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 11,651 vehicles/day
+ - Light Vehicles: 10,592 vehicles/day
+ - Heavy Vehicles: 1,059 vehicles/day
+Percentage of Heavy Vehicles: 9.09%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STACEY STREET
+Suburb: BANKSTOWN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 21,043 vehicles/day
+ - Light Vehicles: 18,184 vehicles/day
+ - Heavy Vehicles: 2,859 vehicles/day
+Percentage of Heavy Vehicles: 13.59%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CITY-WEST LINK ROAD
+Suburb: LILYFIELD
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 18,081 vehicles/day
+ - Light Vehicles: 16,247 vehicles/day
+ - Heavy Vehicles: 1,834 vehicles/day
+Percentage of Heavy Vehicles: 10.14%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: LANE COVE ROAD
+Suburb: NORTH RYDE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 26,962 vehicles/day
+ - Light Vehicles: 24,165 vehicles/day
+ - Heavy Vehicles: 2,797 vehicles/day
+Percentage of Heavy Vehicles: 10.37%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: EDGAR STREET
+Suburb: BANKSTOWN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 8,750 vehicles/day
+ - Light Vehicles: 7,869 vehicles/day
+ - Heavy Vehicles: 881 vehicles/day
+Percentage of Heavy Vehicles: 10.07%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY
+Suburb: MINCHINBURY
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 16,746 vehicles/day
+ - Light Vehicles: 15,077 vehicles/day
+ - Heavy Vehicles: 1,669 vehicles/day
+Percentage of Heavy Vehicles: 9.97%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GEORGES RIVER ROAD
+Suburb: CROYDON PARK
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 12,597 vehicles/day
+ - Light Vehicles: 11,553 vehicles/day
+ - Heavy Vehicles: 1,044 vehicles/day
+Percentage of Heavy Vehicles: 8.29%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GEORGES RIVER ROAD
+Suburb: CROYDON PARK
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 12,708 vehicles/day
+ - Light Vehicles: 11,751 vehicles/day
+ - Heavy Vehicles: 957 vehicles/day
+Percentage of Heavy Vehicles: 7.53%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GEORGES RIVER ROAD
+Suburb: CROYDON PARK
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 25,305 vehicles/day
+ - Light Vehicles: 23,304 vehicles/day
+ - Heavy Vehicles: 2,001 vehicles/day
+Percentage of Heavy Vehicles: 7.91%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: THOMAS STREET
+Suburb: WALLSEND
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 18,922 vehicles/day
+ - Light Vehicles: 16,841 vehicles/day
+ - Heavy Vehicles: 2,081 vehicles/day
+Percentage of Heavy Vehicles: 11.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW LINE ROAD
+Suburb: CHERRYBROOK
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 14,243 vehicles/day
+ - Light Vehicles: 12,947 vehicles/day
+ - Heavy Vehicles: 1,296 vehicles/day
+Percentage of Heavy Vehicles: 9.10%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW LINE ROAD
+Suburb: CHERRYBROOK
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 16,322 vehicles/day
+ - Light Vehicles: 14,905 vehicles/day
+ - Heavy Vehicles: 1,417 vehicles/day
+Percentage of Heavy Vehicles: 8.68%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW LINE ROAD
+Suburb: CHERRYBROOK
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 30,565 vehicles/day
+ - Light Vehicles: 27,852 vehicles/day
+ - Heavy Vehicles: 2,713 vehicles/day
+Percentage of Heavy Vehicles: 8.88%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BEECROFT ROAD
+Suburb: CHELTENHAM
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 15,017 vehicles/day
+ - Light Vehicles: 14,167 vehicles/day
+ - Heavy Vehicles: 850 vehicles/day
+Percentage of Heavy Vehicles: 5.66%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BEECROFT ROAD
+Suburb: CHELTENHAM
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 14,838 vehicles/day
+ - Light Vehicles: 13,916 vehicles/day
+ - Heavy Vehicles: 922 vehicles/day
+Percentage of Heavy Vehicles: 6.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BEECROFT ROAD
+Suburb: CHELTENHAM
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 29,855 vehicles/day
+ - Light Vehicles: 28,083 vehicles/day
+ - Heavy Vehicles: 1,772 vehicles/day
+Percentage of Heavy Vehicles: 5.94%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PENNANT HILLS ROAD
+Suburb: THORNLEIGH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 11,892 vehicles/day
+ - Heavy Vehicles: 7,256 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PENNANT HILLS ROAD
+Suburb: THORNLEIGH
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 5,390 vehicles/day
+ - Heavy Vehicles: 6,937 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PENNANT HILLS ROAD
+Suburb: THORNLEIGH
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 6,502 vehicles/day
+ - Heavy Vehicles: 319 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HWY
+Suburb: KELSO
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 60,744 vehicles/day
+ - Light Vehicles: 54,295 vehicles/day
+ - Heavy Vehicles: 6,449 vehicles/day
+Percentage of Heavy Vehicles: 10.62%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HWY
+Suburb: KELSO
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 29,843 vehicles/day
+ - Light Vehicles: 26,727 vehicles/day
+ - Heavy Vehicles: 3,116 vehicles/day
+Percentage of Heavy Vehicles: 10.44%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HWY
+Suburb: KELSO
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 30,901 vehicles/day
+ - Light Vehicles: 27,568 vehicles/day
+ - Heavy Vehicles: 3,333 vehicles/day
+Percentage of Heavy Vehicles: 10.79%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HWY
+Suburb: DUBBO
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,671 vehicles/day
+ - Light Vehicles: 1,382 vehicles/day
+ - Heavy Vehicles: 1,289 vehicles/day
+Percentage of Heavy Vehicles: 48.26%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HWY
+Suburb: DUBBO
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,613 vehicles/day
+ - Light Vehicles: 1,386 vehicles/day
+ - Heavy Vehicles: 1,227 vehicles/day
+Percentage of Heavy Vehicles: 46.96%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HWY
+Suburb: DUBBO
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,284 vehicles/day
+ - Light Vehicles: 2,768 vehicles/day
+ - Heavy Vehicles: 2,516 vehicles/day
+Percentage of Heavy Vehicles: 47.62%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PENNANT HILLS ROAD
+Suburb: OATLANDS
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 18,591 vehicles/day
+ - Light Vehicles: 16,702 vehicles/day
+ - Heavy Vehicles: 1,889 vehicles/day
+Percentage of Heavy Vehicles: 10.16%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PITTWATER ROAD
+Suburb: NARRABEEN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 16,160 vehicles/day
+ - Light Vehicles: 14,562 vehicles/day
+ - Heavy Vehicles: 1,598 vehicles/day
+Percentage of Heavy Vehicles: 9.89%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: KINGSWAY
+Suburb: MIRANDA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 23,403 vehicles/day
+ - Light Vehicles: 21,625 vehicles/day
+ - Heavy Vehicles: 1,778 vehicles/day
+Percentage of Heavy Vehicles: 7.60%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: THE BOULEVARDE
+Suburb: STRATHFIELD
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 6,374 vehicles/day
+ - Heavy Vehicles: 469 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: THE BOULEVARDE
+Suburb: STRATHFIELD
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 6,247 vehicles/day
+ - Heavy Vehicles: 495 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: THE BOULEVARDE
+Suburb: STRATHFIELD
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 0 vehicles/day
+ - Light Vehicles: 12,621 vehicles/day
+ - Heavy Vehicles: 964 vehicles/day
+Percentage of Heavy Vehicles: 0.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: NORTH WAHROONGA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 44,075 vehicles/day
+ - Light Vehicles: 36,432 vehicles/day
+ - Heavy Vehicles: 7,643 vehicles/day
+Percentage of Heavy Vehicles: 17.34%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: NORTH WAHROONGA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 47,380 vehicles/day
+ - Light Vehicles: 41,453 vehicles/day
+ - Heavy Vehicles: 5,927 vehicles/day
+Percentage of Heavy Vehicles: 12.51%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: NORTH WAHROONGA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 91,455 vehicles/day
+ - Light Vehicles: 77,885 vehicles/day
+ - Heavy Vehicles: 13,570 vehicles/day
+Percentage of Heavy Vehicles: 14.84%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT KURING-GAI
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 41,186 vehicles/day
+ - Light Vehicles: 33,692 vehicles/day
+ - Heavy Vehicles: 7,494 vehicles/day
+Percentage of Heavy Vehicles: 18.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT KURING-GAI
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 41,240 vehicles/day
+ - Light Vehicles: 33,731 vehicles/day
+ - Heavy Vehicles: 7,509 vehicles/day
+Percentage of Heavy Vehicles: 18.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT KURING-GAI
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 82,426 vehicles/day
+ - Light Vehicles: 67,423 vehicles/day
+ - Heavy Vehicles: 15,003 vehicles/day
+Percentage of Heavy Vehicles: 18.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: COWAN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 33,903 vehicles/day
+ - Light Vehicles: 28,094 vehicles/day
+ - Heavy Vehicles: 5,809 vehicles/day
+Percentage of Heavy Vehicles: 17.13%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: COWAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 75,823 vehicles/day
+ - Light Vehicles: 62,015 vehicles/day
+ - Heavy Vehicles: 13,808 vehicles/day
+Percentage of Heavy Vehicles: 18.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: BAR POINT
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 32,315 vehicles/day
+ - Light Vehicles: 26,475 vehicles/day
+ - Heavy Vehicles: 5,840 vehicles/day
+Percentage of Heavy Vehicles: 18.07%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: BAR POINT
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 31,621 vehicles/day
+ - Light Vehicles: 25,938 vehicles/day
+ - Heavy Vehicles: 5,683 vehicles/day
+Percentage of Heavy Vehicles: 17.97%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: BAR POINT
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 63,936 vehicles/day
+ - Light Vehicles: 52,413 vehicles/day
+ - Heavy Vehicles: 11,523 vehicles/day
+Percentage of Heavy Vehicles: 18.02%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: CALGA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 38,009 vehicles/day
+ - Light Vehicles: 30,912 vehicles/day
+ - Heavy Vehicles: 7,097 vehicles/day
+Percentage of Heavy Vehicles: 18.67%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: CALGA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 36,844 vehicles/day
+ - Light Vehicles: 30,469 vehicles/day
+ - Heavy Vehicles: 6,375 vehicles/day
+Percentage of Heavy Vehicles: 17.30%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: CALGA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 74,853 vehicles/day
+ - Light Vehicles: 61,381 vehicles/day
+ - Heavy Vehicles: 13,472 vehicles/day
+Percentage of Heavy Vehicles: 18.00%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: SOMERSBY
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 25,254 vehicles/day
+ - Light Vehicles: 20,105 vehicles/day
+ - Heavy Vehicles: 5,149 vehicles/day
+Percentage of Heavy Vehicles: 20.39%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUNTER EXPRESSWAY
+Suburb: BUCHANAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 33,894 vehicles/day
+ - Light Vehicles: 29,079 vehicles/day
+ - Heavy Vehicles: 4,815 vehicles/day
+Percentage of Heavy Vehicles: 14.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUNTER EXPRESSWAY
+Suburb: BUCHANAN
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 15,641 vehicles/day
+ - Light Vehicles: 13,427 vehicles/day
+ - Heavy Vehicles: 2,214 vehicles/day
+Percentage of Heavy Vehicles: 14.16%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUNTER EXPRESSWAY
+Suburb: BUCHANAN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 18,253 vehicles/day
+ - Light Vehicles: 15,652 vehicles/day
+ - Heavy Vehicles: 2,601 vehicles/day
+Percentage of Heavy Vehicles: 14.25%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: BOOKHAM
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 5,724 vehicles/day
+ - Light Vehicles: 3,435 vehicles/day
+ - Heavy Vehicles: 2,289 vehicles/day
+Percentage of Heavy Vehicles: 39.99%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: BOOKHAM
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 5,698 vehicles/day
+ - Light Vehicles: 3,398 vehicles/day
+ - Heavy Vehicles: 2,300 vehicles/day
+Percentage of Heavy Vehicles: 40.37%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: BOOKHAM
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 11,422 vehicles/day
+ - Light Vehicles: 6,833 vehicles/day
+ - Heavy Vehicles: 4,589 vehicles/day
+Percentage of Heavy Vehicles: 40.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MANTON
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 4,867 vehicles/day
+ - Light Vehicles: 2,672 vehicles/day
+ - Heavy Vehicles: 2,195 vehicles/day
+Percentage of Heavy Vehicles: 45.10%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MANTON
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 4,771 vehicles/day
+ - Light Vehicles: 2,628 vehicles/day
+ - Heavy Vehicles: 2,143 vehicles/day
+Percentage of Heavy Vehicles: 44.92%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MANTON
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 9,638 vehicles/day
+ - Light Vehicles: 5,300 vehicles/day
+ - Heavy Vehicles: 4,338 vehicles/day
+Percentage of Heavy Vehicles: 45.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOUNT OUSLEY ROAD HVCS
+Suburb: MOUNT KEIRA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 28,064 vehicles/day
+ - Light Vehicles: 23,105 vehicles/day
+ - Heavy Vehicles: 4,959 vehicles/day
+Percentage of Heavy Vehicles: 17.67%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOUNT OUSLEY ROAD HVCS
+Suburb: MOUNT KEIRA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 27,704 vehicles/day
+ - Light Vehicles: 22,650 vehicles/day
+ - Heavy Vehicles: 5,054 vehicles/day
+Percentage of Heavy Vehicles: 18.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MOUNT OUSLEY ROAD HVCS
+Suburb: MOUNT KEIRA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 55,768 vehicles/day
+ - Light Vehicles: 45,755 vehicles/day
+ - Heavy Vehicles: 10,013 vehicles/day
+Percentage of Heavy Vehicles: 17.95%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MELBOURNE STREET
+Suburb: MULWALA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 5,225 vehicles/day
+ - Light Vehicles: 4,662 vehicles/day
+ - Heavy Vehicles: 563 vehicles/day
+Percentage of Heavy Vehicles: 10.78%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MELBOURNE STREET
+Suburb: MULWALA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 5,363 vehicles/day
+ - Light Vehicles: 4,672 vehicles/day
+ - Heavy Vehicles: 691 vehicles/day
+Percentage of Heavy Vehicles: 12.88%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MELBOURNE STREET
+Suburb: MULWALA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 10,588 vehicles/day
+ - Light Vehicles: 9,334 vehicles/day
+ - Heavy Vehicles: 1,254 vehicles/day
+Percentage of Heavy Vehicles: 11.84%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL HIGHWAY
+Suburb: NYNGAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 2,433 vehicles/day
+ - Light Vehicles: 1,737 vehicles/day
+ - Heavy Vehicles: 696 vehicles/day
+Percentage of Heavy Vehicles: 28.61%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL HIGHWAY
+Suburb: NYNGAN
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,196 vehicles/day
+ - Light Vehicles: 859 vehicles/day
+ - Heavy Vehicles: 337 vehicles/day
+Percentage of Heavy Vehicles: 28.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL HIGHWAY
+Suburb: NYNGAN
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,237 vehicles/day
+ - Light Vehicles: 878 vehicles/day
+ - Heavy Vehicles: 359 vehicles/day
+Percentage of Heavy Vehicles: 29.02%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: JONES ISLAND
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 9,493 vehicles/day
+ - Light Vehicles: 7,245 vehicles/day
+ - Heavy Vehicles: 2,248 vehicles/day
+Percentage of Heavy Vehicles: 23.68%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: JONES ISLAND
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 9,771 vehicles/day
+ - Light Vehicles: 7,357 vehicles/day
+ - Heavy Vehicles: 2,414 vehicles/day
+Percentage of Heavy Vehicles: 24.71%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: JONES ISLAND
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 19,264 vehicles/day
+ - Light Vehicles: 14,602 vehicles/day
+ - Heavy Vehicles: 4,662 vehicles/day
+Percentage of Heavy Vehicles: 24.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY HVCS
+Suburb: MARULAN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 3,649 vehicles/day
+ - Light Vehicles: 730 vehicles/day
+ - Heavy Vehicles: 2,919 vehicles/day
+Percentage of Heavy Vehicles: 79.99%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY HEIGHTS
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,217 vehicles/day
+ - Light Vehicles: 3,954 vehicles/day
+ - Heavy Vehicles: 263 vehicles/day
+Percentage of Heavy Vehicles: 6.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY HEIGHTS
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 2,023 vehicles/day
+ - Light Vehicles: 1,874 vehicles/day
+ - Heavy Vehicles: 149 vehicles/day
+Percentage of Heavy Vehicles: 7.37%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY HEIGHTS
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 2,194 vehicles/day
+ - Light Vehicles: 2,080 vehicles/day
+ - Heavy Vehicles: 114 vehicles/day
+Percentage of Heavy Vehicles: 5.20%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: VICTORIA ROAD
+Suburb: HUNTLEYS POINT
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 19,284 vehicles/day
+ - Light Vehicles: 17,900 vehicles/day
+ - Heavy Vehicles: 1,384 vehicles/day
+Percentage of Heavy Vehicles: 7.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MARULAN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 13,237 vehicles/day
+ - Light Vehicles: 10,555 vehicles/day
+ - Heavy Vehicles: 2,682 vehicles/day
+Percentage of Heavy Vehicles: 20.26%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MARULAN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 11,529 vehicles/day
+ - Light Vehicles: 10,214 vehicles/day
+ - Heavy Vehicles: 1,315 vehicles/day
+Percentage of Heavy Vehicles: 11.41%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY
+Suburb: MARULAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 24,766 vehicles/day
+ - Light Vehicles: 20,769 vehicles/day
+ - Heavy Vehicles: 3,997 vehicles/day
+Percentage of Heavy Vehicles: 16.14%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: HUME HIGHWAY HVCS
+Suburb: MARULAN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 3,393 vehicles/day
+ - Light Vehicles: 539 vehicles/day
+ - Heavy Vehicles: 2,854 vehicles/day
+Percentage of Heavy Vehicles: 84.11%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY HVCS
+Suburb: MOUNT WHITE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 11,175 vehicles/day
+ - Light Vehicles: 59 vehicles/day
+ - Heavy Vehicles: 11,116 vehicles/day
+Percentage of Heavy Vehicles: 99.47%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY HVCS
+Suburb: BLACKHEATH
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 8,006 vehicles/day
+ - Light Vehicles: 11,270 vehicles/day
+ - Heavy Vehicles: 2,996 vehicles/day
+Percentage of Heavy Vehicles: 37.42%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY HVCS
+Suburb: BLACKHEATH
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 15,206 vehicles/day
+ - Light Vehicles: 14,957 vehicles/day
+ - Heavy Vehicles: 7,287 vehicles/day
+Percentage of Heavy Vehicles: 47.92%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GREAT WESTERN HIGHWAY HVCS
+Suburb: BLACKHEATH
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 13,724 vehicles/day
+ - Light Vehicles: 20,391 vehicles/day
+ - Heavy Vehicles: 6,631 vehicles/day
+Percentage of Heavy Vehicles: 48.32%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: GALSTON
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 8,788 vehicles/day
+ - Light Vehicles: 8,096 vehicles/day
+ - Heavy Vehicles: 692 vehicles/day
+Percentage of Heavy Vehicles: 7.87%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: GALSTON
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 4,214 vehicles/day
+ - Light Vehicles: 3,880 vehicles/day
+ - Heavy Vehicles: 334 vehicles/day
+Percentage of Heavy Vehicles: 7.93%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: GALSTON
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 4,574 vehicles/day
+ - Light Vehicles: 4,216 vehicles/day
+ - Heavy Vehicles: 358 vehicles/day
+Percentage of Heavy Vehicles: 7.83%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 16,005 vehicles/day
+ - Light Vehicles: 15,124 vehicles/day
+ - Heavy Vehicles: 881 vehicles/day
+Percentage of Heavy Vehicles: 5.50%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 7,815 vehicles/day
+ - Light Vehicles: 7,397 vehicles/day
+ - Heavy Vehicles: 418 vehicles/day
+Percentage of Heavy Vehicles: 5.35%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GALSTON ROAD
+Suburb: HORNSBY
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 8,190 vehicles/day
+ - Light Vehicles: 7,727 vehicles/day
+ - Heavy Vehicles: 463 vehicles/day
+Percentage of Heavy Vehicles: 5.65%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BELLS LINE OF ROAD
+Suburb: BELL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 2,996 vehicles/day
+ - Light Vehicles: 2,487 vehicles/day
+ - Heavy Vehicles: 509 vehicles/day
+Percentage of Heavy Vehicles: 16.99%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BELLS LINE OF ROAD
+Suburb: BELL
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,476 vehicles/day
+ - Light Vehicles: 1,236 vehicles/day
+ - Heavy Vehicles: 240 vehicles/day
+Percentage of Heavy Vehicles: 16.26%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BELLS LINE OF ROAD
+Suburb: BELL
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,520 vehicles/day
+ - Light Vehicles: 1,251 vehicles/day
+ - Heavy Vehicles: 269 vehicles/day
+Percentage of Heavy Vehicles: 17.70%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT WHITE
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 38,410 vehicles/day
+ - Light Vehicles: 34,077 vehicles/day
+ - Heavy Vehicles: 4,333 vehicles/day
+Percentage of Heavy Vehicles: 11.28%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT WHITE
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 39,210 vehicles/day
+ - Light Vehicles: 34,943 vehicles/day
+ - Heavy Vehicles: 4,267 vehicles/day
+Percentage of Heavy Vehicles: 10.88%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC MOTORWAY
+Suburb: MOUNT WHITE
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 77,620 vehicles/day
+ - Light Vehicles: 69,020 vehicles/day
+ - Heavy Vehicles: 8,600 vehicles/day
+Percentage of Heavy Vehicles: 11.08%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: PACIFIC HIGHWAY
+Suburb: TWELVE MILE CREEK
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 12,602 vehicles/day
+ - Light Vehicles: 11,267 vehicles/day
+ - Heavy Vehicles: 1,335 vehicles/day
+Percentage of Heavy Vehicles: 10.59%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: JAORIMIN ROAD
+Suburb: MARULAN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 363 vehicles/day
+ - Light Vehicles: 177 vehicles/day
+ - Heavy Vehicles: 186 vehicles/day
+Percentage of Heavy Vehicles: 51.24%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: JAORIMIN ROAD
+Suburb: MARULAN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 245 vehicles/day
+ - Light Vehicles: 60 vehicles/day
+ - Heavy Vehicles: 185 vehicles/day
+Percentage of Heavy Vehicles: 75.51%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: JAORIMIN ROAD
+Suburb: MARULAN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 608 vehicles/day
+ - Light Vehicles: 237 vehicles/day
+ - Heavy Vehicles: 371 vehicles/day
+Percentage of Heavy Vehicles: 61.02%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: ABERDEEN
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 11,240 vehicles/day
+ - Light Vehicles: 8,903 vehicles/day
+ - Heavy Vehicles: 2,337 vehicles/day
+Percentage of Heavy Vehicles: 20.79%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: ABERDEEN
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 11,339 vehicles/day
+ - Light Vehicles: 8,916 vehicles/day
+ - Heavy Vehicles: 2,423 vehicles/day
+Percentage of Heavy Vehicles: 21.37%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: ABERDEEN
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 22,579 vehicles/day
+ - Light Vehicles: 17,819 vehicles/day
+ - Heavy Vehicles: 4,760 vehicles/day
+Percentage of Heavy Vehicles: 21.08%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: SANDY HOLLOW
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,086 vehicles/day
+ - Light Vehicles: 3,718 vehicles/day
+ - Heavy Vehicles: 1,368 vehicles/day
+Percentage of Heavy Vehicles: 26.90%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: SANDY HOLLOW
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 2,507 vehicles/day
+ - Light Vehicles: 1,834 vehicles/day
+ - Heavy Vehicles: 673 vehicles/day
+Percentage of Heavy Vehicles: 26.84%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: SANDY HOLLOW
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 2,579 vehicles/day
+ - Light Vehicles: 1,884 vehicles/day
+ - Heavy Vehicles: 695 vehicles/day
+Percentage of Heavy Vehicles: 26.95%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: MERRIWA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 2,404 vehicles/day
+ - Light Vehicles: 1,775 vehicles/day
+ - Heavy Vehicles: 629 vehicles/day
+Percentage of Heavy Vehicles: 26.16%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: MERRIWA
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 1,185 vehicles/day
+ - Light Vehicles: 884 vehicles/day
+ - Heavy Vehicles: 301 vehicles/day
+Percentage of Heavy Vehicles: 25.40%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: GOLDEN
+Suburb: MERRIWA
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 1,219 vehicles/day
+ - Light Vehicles: 891 vehicles/day
+ - Heavy Vehicles: 328 vehicles/day
+Percentage of Heavy Vehicles: 26.91%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WELLINGTON
+Suburb: MOLONG
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,498 vehicles/day
+ - Light Vehicles: 1,819 vehicles/day
+ - Heavy Vehicles: 679 vehicles/day
+Percentage of Heavy Vehicles: 27.18%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WELLINGTON
+Suburb: MOLONG
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,500 vehicles/day
+ - Light Vehicles: 1,785 vehicles/day
+ - Heavy Vehicles: 715 vehicles/day
+Percentage of Heavy Vehicles: 28.60%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: WELLINGTON
+Suburb: MOLONG
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,998 vehicles/day
+ - Light Vehicles: 3,604 vehicles/day
+ - Heavy Vehicles: 1,394 vehicles/day
+Percentage of Heavy Vehicles: 27.89%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL
+Suburb: CUNDUMBUL
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,378 vehicles/day
+ - Light Vehicles: 1,651 vehicles/day
+ - Heavy Vehicles: 727 vehicles/day
+Percentage of Heavy Vehicles: 30.57%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL
+Suburb: CUNDUMBUL
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,391 vehicles/day
+ - Light Vehicles: 1,659 vehicles/day
+ - Heavy Vehicles: 732 vehicles/day
+Percentage of Heavy Vehicles: 30.61%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: MITCHELL
+Suburb: CUNDUMBUL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,769 vehicles/day
+ - Light Vehicles: 3,310 vehicles/day
+ - Heavy Vehicles: 1,459 vehicles/day
+Percentage of Heavy Vehicles: 30.59%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: 
+Suburb: EARLWOOD
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 30,616 vehicles/day
+ - Light Vehicles: 25,359 vehicles/day
+ - Heavy Vehicles: 5,257 vehicles/day
+Percentage of Heavy Vehicles: 17.17%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: 
+Suburb: ARNCLIFFE
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 30,426 vehicles/day
+ - Light Vehicles: 25,191 vehicles/day
+ - Heavy Vehicles: 5,235 vehicles/day
+Percentage of Heavy Vehicles: 17.21%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: BELFORD
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 14,259 vehicles/day
+ - Light Vehicles: 11,405 vehicles/day
+ - Heavy Vehicles: 2,854 vehicles/day
+Percentage of Heavy Vehicles: 20.02%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: BELFORD
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 14,186 vehicles/day
+ - Light Vehicles: 11,286 vehicles/day
+ - Heavy Vehicles: 2,900 vehicles/day
+Percentage of Heavy Vehicles: 20.44%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL
+Suburb: CARAGABAL
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 1,932 vehicles/day
+ - Light Vehicles: 1,010 vehicles/day
+ - Heavy Vehicles: 922 vehicles/day
+Percentage of Heavy Vehicles: 47.72%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL
+Suburb: CARAGABAL
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 1,834 vehicles/day
+ - Light Vehicles: 992 vehicles/day
+ - Heavy Vehicles: 842 vehicles/day
+Percentage of Heavy Vehicles: 45.91%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL
+Suburb: CARAGABAL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 3,766 vehicles/day
+ - Light Vehicles: 2,002 vehicles/day
+ - Heavy Vehicles: 1,764 vehicles/day
+Percentage of Heavy Vehicles: 46.84%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CASWELL
+Suburb: TOMINGLEY
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,789 vehicles/day
+ - Light Vehicles: 1,735 vehicles/day
+ - Heavy Vehicles: 1,054 vehicles/day
+Percentage of Heavy Vehicles: 37.79%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CASWELL
+Suburb: TOMINGLEY
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,659 vehicles/day
+ - Light Vehicles: 1,678 vehicles/day
+ - Heavy Vehicles: 981 vehicles/day
+Percentage of Heavy Vehicles: 36.89%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: CASWELL
+Suburb: TOMINGLEY
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 5,448 vehicles/day
+ - Light Vehicles: 3,413 vehicles/day
+ - Heavy Vehicles: 2,035 vehicles/day
+Percentage of Heavy Vehicles: 37.35%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: BOGGABILLA
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 3,888 vehicles/day
+ - Light Vehicles: 2,512 vehicles/day
+ - Heavy Vehicles: 1,376 vehicles/day
+Percentage of Heavy Vehicles: 35.39%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: BOGGABILLA
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 3,808 vehicles/day
+ - Light Vehicles: 2,433 vehicles/day
+ - Heavy Vehicles: 1,375 vehicles/day
+Percentage of Heavy Vehicles: 36.11%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEWELL HIGHWAY
+Suburb: BOGGABILLA
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 7,696 vehicles/day
+ - Light Vehicles: 4,945 vehicles/day
+ - Heavy Vehicles: 2,751 vehicles/day
+Percentage of Heavy Vehicles: 35.75%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: BENDEMEER
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,252 vehicles/day
+ - Light Vehicles: 1,749 vehicles/day
+ - Heavy Vehicles: 503 vehicles/day
+Percentage of Heavy Vehicles: 22.34%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: BENDEMEER
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,290 vehicles/day
+ - Light Vehicles: 1,752 vehicles/day
+ - Heavy Vehicles: 538 vehicles/day
+Percentage of Heavy Vehicles: 23.49%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: BENDEMEER
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,542 vehicles/day
+ - Light Vehicles: 3,501 vehicles/day
+ - Heavy Vehicles: 1,041 vehicles/day
+Percentage of Heavy Vehicles: 22.92%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: MISSING
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 2,231 vehicles/day
+ - Light Vehicles: 1,736 vehicles/day
+ - Heavy Vehicles: 495 vehicles/day
+Percentage of Heavy Vehicles: 22.19%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: MISSING
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 2,266 vehicles/day
+ - Light Vehicles: 1,764 vehicles/day
+ - Heavy Vehicles: 502 vehicles/day
+Percentage of Heavy Vehicles: 22.15%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: NEW ENGLAND
+Suburb: MISSING
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 4,497 vehicles/day
+ - Light Vehicles: 3,500 vehicles/day
+ - Heavy Vehicles: 997 vehicles/day
+Percentage of Heavy Vehicles: 22.17%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: MISSING
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 1,505 vehicles/day
+ - Light Vehicles: 725 vehicles/day
+ - Heavy Vehicles: 780 vehicles/day
+Percentage of Heavy Vehicles: 51.83%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: MISSING
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 743 vehicles/day
+ - Light Vehicles: 364 vehicles/day
+ - Heavy Vehicles: 379 vehicles/day
+Percentage of Heavy Vehicles: 51.01%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: MISSING
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 762 vehicles/day
+ - Light Vehicles: 361 vehicles/day
+ - Heavy Vehicles: 401 vehicles/day
+Percentage of Heavy Vehicles: 52.62%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: BALRANALD
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 1,495 vehicles/day
+ - Light Vehicles: 718 vehicles/day
+ - Heavy Vehicles: 777 vehicles/day
+Percentage of Heavy Vehicles: 51.97%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: BALRANALD
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 738 vehicles/day
+ - Light Vehicles: 355 vehicles/day
+ - Heavy Vehicles: 383 vehicles/day
+Percentage of Heavy Vehicles: 51.90%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: STURT
+Suburb: BALRANALD
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 757 vehicles/day
+ - Light Vehicles: 363 vehicles/day
+ - Heavy Vehicles: 394 vehicles/day
+Percentage of Heavy Vehicles: 52.05%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: MISSING
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 695 vehicles/day
+ - Light Vehicles: 468 vehicles/day
+ - Heavy Vehicles: 227 vehicles/day
+Percentage of Heavy Vehicles: 32.66%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: MISSING
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 342 vehicles/day
+ - Light Vehicles: 231 vehicles/day
+ - Heavy Vehicles: 111 vehicles/day
+Percentage of Heavy Vehicles: 32.46%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: MISSING
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 353 vehicles/day
+ - Light Vehicles: 237 vehicles/day
+ - Heavy Vehicles: 116 vehicles/day
+Percentage of Heavy Vehicles: 32.86%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: BROKEN HILL
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 692 vehicles/day
+ - Light Vehicles: 470 vehicles/day
+ - Heavy Vehicles: 222 vehicles/day
+Percentage of Heavy Vehicles: 32.08%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: BROKEN HILL
+Year: 2025
+Direction: EAST
+Average Daily Vehicle Volume: 339 vehicles/day
+ - Light Vehicles: 234 vehicles/day
+ - Heavy Vehicles: 105 vehicles/day
+Percentage of Heavy Vehicles: 30.97%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: BARRIER
+Suburb: BROKEN HILL
+Year: 2025
+Direction: WEST
+Average Daily Vehicle Volume: 353 vehicles/day
+ - Light Vehicles: 236 vehicles/day
+ - Heavy Vehicles: 117 vehicles/day
+Percentage of Heavy Vehicles: 33.14%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SUMMERLAND
+Suburb: CASINO
+Year: 2025
+Direction: NORTH
+Average Daily Vehicle Volume: 3,079 vehicles/day
+ - Light Vehicles: 2,543 vehicles/day
+ - Heavy Vehicles: 536 vehicles/day
+Percentage of Heavy Vehicles: 17.41%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SUMMERLAND
+Suburb: CASINO
+Year: 2025
+Direction: SOUTH
+Average Daily Vehicle Volume: 3,100 vehicles/day
+ - Light Vehicles: 2,518 vehicles/day
+ - Heavy Vehicles: 582 vehicles/day
+Percentage of Heavy Vehicles: 18.77%
+------------------------------------------------------------
+
+Traffic Analysis Summary
+
+Road: SUMMERLAND
+Suburb: CASINO
+Year: 2025
+Direction: BOTH
+Average Daily Vehicle Volume: 6,179 vehicles/day
+ - Light Vehicles: 5,061 vehicles/day
+ - Heavy Vehicles: 1,118 vehicles/day
+Percentage of Heavy Vehicles: 18.09%
+------------------------------------------------------------
